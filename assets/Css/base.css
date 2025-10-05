@@ -1,0 +1,79 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+
+:root{
+    --color-one:#EFEFEF;
+    --color-two:#828282;
+    --color-text:#78879F;
+
+    --font-family-one: "DM Sans", sans-serif;
+}
+
+body{
+    font-family: var(--font-family-one);
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+}
+
+a{
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+@media  (max-width: 1200px) {
+    .container{
+        max-width: 960px;
+    }
+}
+
+@media  (max-width: 992px) {
+    .container{
+        max-width: 720px;
+    }
+}
+
+.button{
+    background-color: #F9E0CF;
+    color: black;
+    height: 70px;
+    border-radius: 8px;
+    padding: 10px 40px;
+    font-weight: 600;
+    align-items: center;
+    position: relative;
+    font-size: 18px;
+    border-color: #F9E0CF;
+    margin-bottom: 10px;
+}
+
+.button:hover{
+    background-color: #fff;
+}
+
+.button-two{
+    background-color: transparent;
+    color: white;
+    height: 70px;
+    border-radius: 8px;
+    padding: 10px 40px;
+    font-weight: 800;
+    align-items: center;
+    position: relative;
+    font-size: 18px;
+    cursor: pointer;
+    /* border-color: white; */
+    margin-bottom: 10px;
+}
+
+.button-two:hover{
+    background-color: #F9E0CF;
+    color: black;
+}
